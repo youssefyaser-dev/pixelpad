@@ -1,0 +1,1 @@
+{ "name": "pixelpad", "version": "1.0.0", "description": "A 16 x 16 pixel art editor: pen, line, rectangle, oval and fill tools, undo and redo, flip and rotate, PNG export and a short share code.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8802" }, "license": "MIT" }
